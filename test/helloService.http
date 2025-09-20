@@ -1,0 +1,8 @@
+@baseUrl = http://localhost:4004/odata/v4
+
+GET {{baseUrl}}/hello/getCurrentDateTime
+
+GET {{baseUrl}}/hello/multiplyNum(num1=10,num2=20)
+
+GET {{baseUrl}}/hello/sayHello(name='John')
+
